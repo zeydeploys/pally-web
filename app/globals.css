@@ -150,63 +150,16 @@ a {
   max-width: 460px;
   margin: 0 auto;
 }
-.lp-cta-note {
-  font-size: 13px;
-  color: var(--muted);
-  margin-top: 12px;
-}
 
-/* Form */
-.wl-row {
-  display: flex;
-  gap: 8px;
+/* App Store rozeti */
+.app-store-badge {
+  display: inline-block;
+  line-height: 0;
 }
-.wl-input {
-  flex: 1;
-  min-width: 0;
-  padding: 14px 16px;
-  font-size: 16px;
-  border: 1px solid var(--sage-border);
-  border-radius: 12px;
-  background: var(--card);
-  color: var(--text);
-  outline: none;
-}
-.wl-input:focus {
-  border-color: var(--sage);
-}
-.wl-btn {
-  padding: 14px 20px;
-  font-size: 15px;
-  font-weight: 600;
-  color: #fff;
-  background: var(--sage);
-  border: none;
-  border-radius: 12px;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.wl-btn:disabled {
-  opacity: 0.6;
-  cursor: default;
-}
-.wl-notice {
-  padding: 14px 16px;
-  border-radius: 12px;
-  font-size: 15px;
-  line-height: 1.5;
-  text-align: center;
-}
-.wl-notice--info {
-  color: var(--info);
-  background: var(--info-light);
-}
-.wl-notice--error {
-  color: var(--danger);
-  background: var(--danger-light);
-  margin-top: 10px;
-  text-align: left;
-  font-size: 14px;
+.app-store-badge img {
+  display: block;
+  width: 180px;
+  height: auto;
 }
 
 /* Features */
@@ -265,12 +218,6 @@ a {
   .lp-features {
     grid-template-columns: 1fr;
   }
-  .wl-row {
-    flex-direction: column;
-  }
-  .wl-btn {
-    width: 100%;
-  }
 }
 
 /* Hukuki belge başlığı: marka + dil bağlantısı */
@@ -299,12 +246,12 @@ a {
 .join-card .brand {
   margin-bottom: 24px;
 }
-.join-label {
+.join-card .join-label {
   margin: 0 0 6px;
   font-size: 13px;
   color: var(--muted);
 }
-.join-code {
+.join-card .join-code {
   margin: 0 0 24px;
   font-size: 34px;
   font-weight: 700;
@@ -314,30 +261,20 @@ a {
   overflow-wrap: anywhere;
   line-height: 1.2;
 }
-.join-cta {
-  display: block;
-  padding: 14px 20px;
-  font-size: 15px;
-  font-weight: 600;
-  color: #fff;
-  background: var(--sage);
-  border-radius: 12px;
-  text-decoration: none;
-}
-.join-hint {
+.join-card .join-hint {
   margin: 20px 0 0;
   font-size: 14px;
   line-height: 1.5;
   color: var(--muted);
 }
-.join-hint--en {
+.join-card .join-hint--en {
   margin-top: 8px;
   padding-top: 12px;
   border-top: 1px solid var(--border);
 }
 
 @media (max-width: 380px) {
-  .join-code {
+  .join-card .join-code {
     font-size: 28px;
     letter-spacing: 4px;
   }

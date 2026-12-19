@@ -1,8 +1,9 @@
 import Link from "next/link";
+import AppStoreBadge from "../../components/AppStoreBadge";
 
 export const metadata = { title: "Gruba katıl — Join a group — Pally" };
 
-const APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6782350941?pt=128743305&ct=getpally_site&mt=8";
+const APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6782350941?pt=128743305&ct=invite_page&mt=8";
 
 export default async function JoinPage({ params }: PageProps<"/join/[code]">) {
   const { code } = await params;
@@ -19,9 +20,7 @@ export default async function JoinPage({ params }: PageProps<"/join/[code]">) {
         <p className="join-label">Davet kodu · Invite code</p>
         <p className="join-code">{shown}</p>
 
-        <a className="join-cta" href={APP_STORE_URL}>
-          Pally&apos;yi indir · Download Pally
-        </a>
+        <AppStoreBadge href={APP_STORE_URL} />
 
         <p className="join-hint">
           Uygulama zaten yüklüyse Gruplar ekranından{" "}

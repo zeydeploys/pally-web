@@ -1,10 +1,13 @@
-import WaitlistForm from "./components/WaitlistForm";
+import AppStoreBadge from "./components/AppStoreBadge";
+
+const APP_STORE_URL =
+  "https://apps.apple.com/app/apple-store/id6782350941?pt=128743305&ct=getpally_site&mt=8";
 
 export default function Home() {
   return (
     <main className="lp">
       <section className="lp-hero">
-        <span className="lp-badge">Çok yakında · iOS</span>
+        <span className="lp-badge">App Store&apos;da · iOS</span>
         <h1 className="lp-title">
           Hesap karışmasın,
           <br />
@@ -15,10 +18,7 @@ export default function Home() {
           borçlu — Pally hepsini senin yerine tutar. Sen anın tadını çıkar.
         </p>
         <div className="lp-cta">
-          <WaitlistForm />
-          <p className="lp-cta-note">
-            Lansmanda ilk sen haberdar ol. Spam yok.
-          </p>
+          <AppStoreBadge href={APP_STORE_URL} />
         </div>
       </section>
 
