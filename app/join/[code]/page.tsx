@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = { title: "Gruba katıl — Join a group — Pally" };
 
-const APP_STORE_URL = "https://apps.apple.com/app/id6782350941";
+const APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6782350941?pt=128743305&ct=getpally_site&mt=8";
 
 export default async function JoinPage({ params }: PageProps<"/join/[code]">) {
   const { code } = await params;
