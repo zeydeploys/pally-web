@@ -28,9 +28,9 @@ Pally, kullanıcıların grup içinde harcamalarını kaydetmesini, paylaşması
 Pally'nin temel özellikleri ücretsizdir. Bazı özellikler (ör. ücretsiz aylık kotanın üzerinde yapılan yapay zekâ fiş taramaları) **Pally Premium** kapsamında sunulur.
 
 **Otomatik yenilenen abonelikler.**
-- Premium, aylık veya yıllık **otomatik yenilenen abonelik** olarak sunulur. Ayrıca tek seferlik **ömür boyu** satın alma seçeneği de bulunabilir.
+- Premium, aylık veya yıllık **otomatik yenilenen abonelik** olarak sunulur.
 - Ödeme, satın almayı onayladığında Apple Kimliği hesabına yansıtılır.
-- Abonelik, **mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir** ve hesabın aynı dönem için ücretlendirilir.
+- Abonelik, **mevcut dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir** ve hesabın aynı uzunlukta yeni bir dönem için ücretlendirilir.
 - Aboneliğini, cihazının **App Store hesap ayarlarından** istediğin zaman yönetebilir veya iptal edebilirsin. İptal, mevcut dönemin sonunda geçerli olur.
 - Güncel fiyatlar uygulama içinde, satın alma ekranında gösterilir ve bölgeye göre değişebilir.
 - İadeler, Apple'ın App Store iade politikasına tabidir; ödemeleri doğrudan biz tahsil etmediğimiz için iade talepleri Apple üzerinden yürütülür.

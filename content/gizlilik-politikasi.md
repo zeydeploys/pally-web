@@ -1,6 +1,6 @@
 # Pally Gizlilik Politikası
 
-**Son güncelleme:** 19 Haziran 2026
+**Son güncelleme:** 26 Aralık 2026
 
 Bu Gizlilik Politikası, Pally ("Uygulama", "Pally", "biz") mobil uygulamasını kullandığında kişisel verilerinin nasıl toplandığını, kullanıldığını, paylaşıldığını ve korunduğunu açıklar. Pally, **Zeynep Altuntaş** tarafından geliştirilen ve işletilen bir uygulamadır.
 
@@ -15,6 +15,13 @@ Uygulamayı kullanarak bu politikada açıklanan uygulamaları kabul etmiş olur
 
 **Hesap bilgileri.** Kayıt olurken e-posta adresin ve şifren (şifre, kimlik doğrulama sağlayıcımız tarafından şifrelenmiş olarak saklanır; biz düz metin şifreni görmeyiz). İsteğe bağlı olarak görünen adın ve profil görselin.
 
+**Apple veya Google ile giriş.** Bu yöntemi seçersen, hesabını açmak ve kimliğini doğrulamak için şunları alırız:
+
+- **Apple:** hesap kimliğin, e-posta adresin (gizlersen Apple'ın yönlendirme adresi) ve paylaşırsan adın.
+- **Google:** hesap kimliğin, e-posta adresin, adın ve profil fotoğrafının bağlantısı.
+
+Şifreni görmeyiz. Google, giriş sırasında cihaz ve kullanım verilerini kendi gizlilik politikası kapsamında, kendi analizi için de işleyebilir.
+
 **Uygulamada oluşturduğun içerik.** Kurduğun gruplar, eklediğin harcamalar, ödemeler/hesaplaşmalar ve gruba eklediğin üye adları. Bu veriler senin hesabını ve grup üyelerinle paylaştığın bilgileri yönetmek için tutulur.
 
 **Fiş görüntüleri (AI tarama özelliği).** Fiş tarama özelliğini kullandığında, yüklediğin veya çektiğin fiş görüntüsü, yalnızca harcama bilgilerini (tutar, tarih, satıcı vb.) otomatik olarak çıkarmak amacıyla hizmet sağlayıcımız **Anthropic**'in Claude API hizmetine iletilir ve işlenir.
@@ -26,7 +33,7 @@ Görüntüler işlendikten sonra tarafımızca saklanmaz; yalnızca çıkarılan
 
 **Teknik kayıtlar.** Altyapı sağlayıcılarımız, hizmetin güvenliği ve çalışması için standart erişim kayıtları (ör. IP adresi, zaman damgası) tutabilir.
 
-Yukarıdakiler dışında herhangi bir analitik, çökme raporlama veya reklam/izleme aracı kullanmıyoruz.
+Yukarıda belirtilenler dışında herhangi bir analitik, çökme raporlama veya reklam/izleme aracı kullanmıyoruz.
 
 ---
 
@@ -51,7 +58,8 @@ Verilerini satmıyoruz. Verilerin yalnızca hizmeti sağlamak için aşağıdaki
 | **Supabase** | Barındırma, veritabanı ve kimlik doğrulama (sunucular AB / İrlanda) |
 | **Anthropic (Claude API)** | Fiş görüntülerinden harcama bilgisi çıkarma |
 | **RevenueCat** | Abonelik ve satın alma durumunun yönetimi |
-| **Apple** | Ödeme işleme ve anlık bildirimler (APNs) |
+| **Apple** | Ödeme işleme, anlık bildirimler (APNs) ve Apple ile giriş |
+| **Google** | Google ile giriş (yalnızca bu yöntemi seçersen) |
 
 ---
 
@@ -71,7 +79,9 @@ Not: Bir gruba eklediğin harcamalar, üye adları ve hesaplaşmalar, o grubun d
 
 ## 6. Saklama ve Silme
 
-Verilerini, hesabın aktif olduğu sürece saklarız. **Hesabını uygulama içinden silebilirsin.** Hesabını sildiğinde, kişisel verilerin silinir; ortak gruplardaki geçmiş kayıtların bütünlüğü için üyeliklerin anonimleştirilir (adın "eski üye" olarak görünür) ve seninle ilişkilendirilemez hâle getirilir.
+Verilerini, hesabın aktif olduğu sürece saklarız. **Hesabını uygulama içinden silebilirsin.** Hesabını sildiğinde, kişisel verilerin silinir; ortak gruplardaki geçmiş kayıtların bütünlüğü için üyeliklerinin hesabınla bağlantısı kaldırılır ve adının yerine yalnızca baş harfin görünür (ör. "Z. (eski üye)"; kayıtlı adın yoksa "Eski üye").
+
+Apple ile giriş yaptıysan ve silerken Apple onayını verirsen, Pally'nin Apple ile giriş izni de iptal edilir. Google erişimini Google hesabının ayarlarından kaldırabilirsin.
 
 ---
 

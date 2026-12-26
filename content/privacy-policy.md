@@ -1,6 +1,6 @@
 # Pally Privacy Policy
 
-**Last updated:** 19 June 2026
+**Last updated:** 26 December 2026
 
 This Privacy Policy explains how your personal data is collected, used, shared and protected when you use the Pally ("Application", "Pally", "we") mobile application. Pally is an application developed and operated by **Zeynep Altuntaş**.
 
@@ -15,6 +15,13 @@ By using the Application, you accept the practices described in this policy.
 
 **Account information.** Your email address and password when you register (your password is stored in encrypted form by our authentication provider; we do not see your plaintext password). Optionally, your display name and profile image.
 
+**Signing in with Apple or Google.** If you choose this method, we receive the following in order to create your account and authenticate you:
+
+- **Apple:** your account identifier, your email address (or Apple's relay address if you hide it) and, if you share it, your name.
+- **Google:** your account identifier, your email address, your name and the link to your profile photo.
+
+We do not see your password. During sign-in, Google may also process device and usage data for its own analytics, under its own privacy policy.
+
 **Content you create in the Application.** The groups you set up, the expenses you add, payments/settlements, and the member names you add to a group. This data is kept in order to manage your account and the information you share with your group members.
 
 **Receipt images (AI scanning feature).** When you use the receipt scanning feature, the receipt image you upload or capture is transmitted to and processed by the Claude API service of our service provider **Anthropic**, solely for the purpose of automatically extracting expense information (amount, date, merchant, etc.).
@@ -26,7 +33,7 @@ Images are not stored by us once they have been processed; only the extracted ex
 
 **Technical records.** Our infrastructure providers may keep standard access records (e.g. IP address, timestamp) for the security and operation of the service.
 
-Other than the above, we do not use any analytics, crash reporting or advertising/tracking tools.
+Other than as described above, we do not use any analytics, crash reporting or advertising/tracking tools.
 
 ---
 
@@ -51,7 +58,8 @@ We do not sell your data. Your data is processed only with the trusted providers
 | **Supabase** | Hosting, database and authentication (servers in the EU / Ireland) |
 | **Anthropic (Claude API)** | Extracting expense information from receipt images |
 | **RevenueCat** | Management of subscription and purchase status |
-| **Apple** | Payment processing and push notifications (APNs) |
+| **Apple** | Payment processing, push notifications (APNs) and Sign in with Apple |
+| **Google** | Sign in with Google (only if you choose this method) |
 
 ---
 
@@ -71,7 +79,9 @@ Note: the expenses, member names and settlements you add to a group can be seen 
 
 ## 6. Retention and Deletion
 
-We retain your data for as long as your account is active. **You can delete your account from within the Application.** When you delete your account, your personal data is deleted; for the integrity of past records in shared groups, your memberships are anonymised (your name appears as "Eski üye") and are rendered incapable of being associated with you.
+We retain your data for as long as your account is active. **You can delete your account from within the Application.** When you delete your account, your personal data is deleted; for the integrity of past records in shared groups, your memberships are unlinked from your account and only your initial is shown in place of your name (e.g. "Z. (eski üye)", meaning "former member"; or "Eski üye" if you have no saved name).
+
+If you signed in with Apple and give Apple's confirmation while deleting, Pally's Sign in with Apple permission is also revoked. You can remove Google access from your Google account settings.
 
 ---
 
